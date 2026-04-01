@@ -1,0 +1,86 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+body {
+  background-color: #fab3a9;
+  text-align: center;
+}
+.container {
+  height: 60vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.game {
+  height: 60vmin;
+  width: 60vmin;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5vmin;
+}
+.box {
+  height: 19vmin;
+  width: 18vmin;
+  border-radius: 2rem;
+  border: none;
+  box-shadow: 0 0 1rem rgba(230, 4, 4, 0.705);
+  font-size: 7vmin;
+  font-style: oblique;
+  color: #89DD93;
+  text-shadow:2px 0px 2rem rgb(160, 0, 253);
+  background-color: rgba(230, 8, 156, 0.774);
+}
+#reset{
+    height: 40px;
+    width: 130px;
+    color: #89DD93;
+    background-color: honeydew;
+    text-shadow:1px 1px 3px rgb(255, 0, 0) ,
+    0 0 1em red ;
+    font-size: 1.2rem;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 600;
+    font-style: oblique;
+    box-shadow: 0 0 1em red,
+    0 0 1em palevioletred;
+    border: none;
+    border-radius: 20pc;
+    
+    
+}
+#reset:checked{
+    box-shadow: 12px 12px 2px 1px rgb(0 0 255 / 0.2);
+}
+#new{
+  height: 40px;
+ width: 130px;
+ color: #c50e0e;
+ background-color: honeydew;
+ text-shadow:1px 1px 3px rgb(255, 0, 0) ,
+ 0 0 1em red ;
+ font-size: 1.2rem;
+ font-family: Georgia, 'Times New Roman', Times, 
+if;
+ font-weight: 600;
+ font-style: oblique;
+ box-shadow: 0 0 1em red,
+ 0 0 1em palevioletred;
+ border: none;
+ border-radius: 20%;   
+}
+#msg{
+    color: rgb(19, 2, 255);
+    font-size: 8vmin;
+    font-style: oblique;
+    font-weight: 800;
+}
+.msg-Container{
+    height: 20vmin;
+    
+}
+.hide{
+    display: none;
+}
